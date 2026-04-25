@@ -1,0 +1,6 @@
+{
+  "name": "College Result Analyzer",
+  "description": "A comprehensive dashboard for analyzing college results, generating rank lists, and visualizing subject performance from CSV data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Data Analysis", "Visualization"]
+}
